@@ -661,7 +661,7 @@ When more than one bibliographic item is referenced, select item first."
            (files
             (find-file (denote-get-path-by-id
                         (denote-extract-id-from-string
-                         (denote-link--find-file-prompt files))))
+                         (denote-select-from-files-prompt files))))
             (goto-char (point-min))
             (search-forward citekey))
            ((null citekey)
